@@ -2,6 +2,7 @@
   "packages": {
     ".": {
       "release-type": "node",
+      "include-component-in-tag": false,
       "prerelease": false,
       "draft": false,
       "bump-minor-pre-major": true,
