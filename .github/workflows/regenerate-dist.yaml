@@ -49,9 +49,7 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: dist
-          path: |
-            dist/index.js
-            dist/index.js.map
+          path: dist/index.cjs
 
   push:
     name: Push
@@ -63,34 +61,26 @@ jobs:
       actions: write
       contents: write
     steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
       - name: Download dist/
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: dist
           path: dist
-      - name: Commit changed files
-        id: commit
+      - name: Commit and push dist/index.cjs
         env:
           GH_TOKEN: ${{ github.token }}
           BRANCH: ${{ github.head_ref }}
+          FILE: dist/index.cjs
         run: |
-          changed=false
-          for file in dist/index.js dist/index.js.map; do
-            # the default media type rejects files larger than 1 MB, the object media type returns their sha
-            sha=$(gh api -H 'Accept: application/vnd.github.object+json' \
-              "repos/$GITHUB_REPOSITORY/contents/$file?ref=$BRANCH" --jq .sha)
-            [[ "$sha" == "$(git hash-object "$file")" ]] && continue
-            base64 -w0 "$file" > content
-            gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/$file" \
-              -f message="chore: regenerate $file" -f branch="$BRANCH" -f sha="$sha" -F content=@content
-            changed=true
-          done
-          echo "changed=$changed" >> "$GITHUB_OUTPUT"
-      # A commit with the GITHUB_TOKEN starts no workflow, so CI is started on the new commit here.
-      - name: Start CI
-        if: ${{ steps.commit.outputs.changed == 'true' }}
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-          BRANCH: ${{ github.head_ref }}
-        run: gh workflow run ci.yaml --ref "$BRANCH"
+          git diff --quiet "$FILE" && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "chore: regenerate $FILE" "$FILE"
+          # fails instead of overwriting if the branch has moved since the build
+          git push origin "HEAD:refs/heads/$BRANCH"
+          # a commit with the GITHUB_TOKEN starts no workflow, so CI is started on the new commit here
+          gh workflow run ci.yaml --ref "$BRANCH"
