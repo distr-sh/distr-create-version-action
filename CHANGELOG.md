@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.9.1](https://github.com/distr-sh/distr-create-version-action/compare/v1.9.0...v1.9.1) (2026-12-02)
+
+
+### Other
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#314](https://github.com/distr-sh/distr-create-version-action/issues/314)) ([8b7ac4a](https://github.com/distr-sh/distr-create-version-action/commit/8b7ac4acb01b9d6d06f9e09f845dc58cb49e1730))
+* **deps:** update pnpm to v12.25.1 ([#253](https://github.com/distr-sh/distr-create-version-action/issues/253)) ([2e56c55](https://github.com/distr-sh/distr-create-version-action/commit/2e56c55880e949ff6aa3b2b815e613c73bc88dad))
+
 ## [1.9.0](https://github.com/distr-sh/distr-create-version-action/compare/v1.8.0...v1.9.0) (2026-11-30)
 
 
