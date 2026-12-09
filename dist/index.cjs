@@ -21873,10 +21873,10 @@ function info(message) {
   process.stdout.write(message + os4.EOL);
 }
 
-// node_modules/.pnpm/@distr-sh+distr-sdk@4.12.0/node_modules/@distr-sh/distr-sdk/dist/client/config.js
+// node_modules/.pnpm/@distr-sh+distr-sdk@4.13.1/node_modules/@distr-sh/distr-sdk/dist/client/config.js
 var defaultClientConfig = { apiBase: "https://app.distr.sh/api/v1/" };
 
-// node_modules/.pnpm/@distr-sh+distr-sdk@4.12.0/node_modules/@distr-sh/distr-sdk/dist/client/client.js
+// node_modules/.pnpm/@distr-sh+distr-sdk@4.13.1/node_modules/@distr-sh/distr-sdk/dist/client/client.js
 var Client = class {
   config;
   constructor(config) {
@@ -22027,7 +22027,7 @@ var Client = class {
   }
 };
 
-// node_modules/.pnpm/@distr-sh+distr-sdk@4.12.0/node_modules/@distr-sh/distr-sdk/dist/client/encoding.js
+// node_modules/.pnpm/@distr-sh+distr-sdk@4.13.1/node_modules/@distr-sh/distr-sdk/dist/client/encoding.js
 function toBase64(value) {
   const bytes = new TextEncoder().encode(value);
   let binary = "";
@@ -22037,7 +22037,7 @@ function toBase64(value) {
   return btoa(binary);
 }
 
-// node_modules/.pnpm/@distr-sh+distr-sdk@4.12.0/node_modules/@distr-sh/distr-sdk/dist/client/service.js
+// node_modules/.pnpm/@distr-sh+distr-sdk@4.13.1/node_modules/@distr-sh/distr-sdk/dist/client/service.js
 var import_preload = __toESM(require_preload(), 1);
 var DistrService = class {
   latestVersionStrategy;
