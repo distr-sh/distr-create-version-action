@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.9.1](https://github.com/distr-sh/distr-create-version-action/compare/v1.9.0...v1.9.1) (2026-12-10)
+
+
+### Other
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#314](https://github.com/distr-sh/distr-create-version-action/issues/314)) ([8b7ac4a](https://github.com/distr-sh/distr-create-version-action/commit/8b7ac4acb01b9d6d06f9e09f845dc58cb49e1730))
+* **deps:** update dependency @distr-sh/distr-sdk to v4.13.1 ([#313](https://github.com/distr-sh/distr-create-version-action/issues/313)) ([fee77b8](https://github.com/distr-sh/distr-create-version-action/commit/fee77b81c382284b4b2e52514b307e76c654e366))
+* **deps:** update dependency prettier to v3.10.2 ([#315](https://github.com/distr-sh/distr-create-version-action/issues/315)) ([ce49862](https://github.com/distr-sh/distr-create-version-action/commit/ce49862bb298a9cbbb8095876fcc958fc5b51cf4))
+* **deps:** update googleapis/release-please-action action to v5.0.1 ([#317](https://github.com/distr-sh/distr-create-version-action/issues/317)) ([096f32e](https://github.com/distr-sh/distr-create-version-action/commit/096f32ee1a012a4965fd3a8ef1f9f5299ee456b7))
+* **deps:** update googleapis/release-please-action action to v5.0.2 ([#318](https://github.com/distr-sh/distr-create-version-action/issues/318)) ([adda99e](https://github.com/distr-sh/distr-create-version-action/commit/adda99e89b4e695752d186134dafd29684d05437))
+* **deps:** update pnpm to v12.25.1 ([#253](https://github.com/distr-sh/distr-create-version-action/issues/253)) ([2e56c55](https://github.com/distr-sh/distr-create-version-action/commit/2e56c55880e949ff6aa3b2b815e613c73bc88dad))
+
 ## [1.9.0](https://github.com/distr-sh/distr-create-version-action/compare/v1.8.0...v1.9.0) (2026-11-30)
 
 
