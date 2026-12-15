@@ -200,7 +200,7 @@ importers:
         version: 0.28.2
       prettier:
         specifier: ^3.10.1
-        version: 3.10.2
+        version: 3.10.3
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -507,8 +507,8 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  prettier@3.10.2:
-    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -726,7 +726,7 @@ snapshots:
       '@esbuild/win32-ia32': 0.28.2
       '@esbuild/win32-x64': 0.28.2
 
-  prettier@3.10.2: {}
+  prettier@3.10.3: {}
 
   semver@7.8.6: {}
 
