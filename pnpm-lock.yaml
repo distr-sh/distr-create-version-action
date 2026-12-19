@@ -190,7 +190,7 @@ importers:
         version: 3.0.1
       '@distr-sh/distr-sdk':
         specifier: ^4.12.0
-        version: 4.13.1
+        version: 4.13.3
     devDependencies:
       '@types/node':
         specifier: ^26.6.11
@@ -219,8 +219,8 @@ packages:
   '@actions/io@3.0.2':
     resolution: {integrity: sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==}
 
-  '@distr-sh/distr-sdk@4.13.1':
-    resolution: {integrity: sha512-qWGQy034MOEDOixrGn7QLtsJvVhFuT6/vwVydjrszHjDlBV9iOJisnrOzgyvws5eFN4T2NCOh7eCF7iLY4E6nw==}
+  '@distr-sh/distr-sdk@4.13.3':
+    resolution: {integrity: sha512-2mfTFEupcJ65wX3GFiBkdJPlxFGp1X4B29yl236hNKMYapRXvcKpEYs/iAMvhz4bERsDaKMGAw/RYR57YgbbKQ==}
     engines: {node: 26.x}
 
   '@esbuild/aix-ppc64@0.28.2':
@@ -551,7 +551,7 @@ snapshots:
 
   '@actions/io@3.0.2': {}
 
-  '@distr-sh/distr-sdk@4.13.1':
+  '@distr-sh/distr-sdk@4.13.3':
     dependencies:
       semver: 7.8.6
 
